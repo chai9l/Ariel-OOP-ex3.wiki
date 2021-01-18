@@ -1,1 +1,4 @@
-[Comparisons pdf](https://docdro.id/0Kgi7RT)
+### ***Comparisons***
+
+[pdf link](https://docdro.id/0Kgi7RT)
+
